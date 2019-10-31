@@ -11,6 +11,8 @@ The dataset that we are currently using is the [NOAA hurricane dataset.](https:/
 Short-Term Hurricane Intensity Prediction
 ](https://journals.ametsoc.org/doi/pdf/10.1175/WAF-D-18-0173.1)
 
+[
+A Sparse Recurrent Neural Network for Trajectory Prediction of Atlantic Hurricanes](http://delivery.acm.org/10.1145/2910000/2908834/p957-moradi-kordmahalleh.pdf?ip=130.15.35.3&id=2908834&acc=ACTIVE%20SERVICE&key=FD0067F557510FFB%2E4668DD3B8A0F45E3%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1572555064_dd74a8d1d29c47f60f61e72d901a91bb)
 ## Chris Papers 
 ## Ashley Papers 
 [Tropical Cyclone Intensity Prediction using Regression Method and Neural Network
