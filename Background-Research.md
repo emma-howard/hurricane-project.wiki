@@ -13,3 +13,5 @@ Short-Term Hurricane Intensity Prediction
 
 ## Chris Papers 
 ## Ashley Papers 
+[Tropical Cyclone Intensity Prediction using Regression Method and Neural Network
+](https://www.jstage.jst.go.jp/article/jmsj1965/76/5/76_5_711/_pdf/-char/ja)
