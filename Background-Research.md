@@ -17,4 +17,6 @@ A Sparse Recurrent Neural Network for Trajectory Prediction of Atlantic Hurrican
 ## Ashley Papers 
 [Tropical Cyclone Intensity Prediction using Regression Method and Neural Network](https://www.jstage.jst.go.jp/article/jmsj1965/76/5/76_5_711/_pdf/-char/ja)
 
+[A neural network approach to predict hurricane intensity in the North Atlantic basin](https://search.proquest.com/docview/305077272/abstract/8B3E276679CA47D7PQ/1?accountid=6180)
+
 
