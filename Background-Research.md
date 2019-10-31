@@ -7,5 +7,9 @@ The dataset that we are currently using is the [NOAA hurricane dataset.](https:/
 [Presicting Hurricane Trajectories using recurrent neural networks](https://arxiv.org/pdf/1802.02548.pdf)
 ## Emma Papers 
 ## Cindy Papers 
+[A Feed Forward Neural Network Based on Model Output Statistics for
+Short-Term Hurricane Intensity Prediction
+](https://journals.ametsoc.org/doi/pdf/10.1175/WAF-D-18-0173.1)
+
 ## Chris Papers 
 ## Ashley Papers 
